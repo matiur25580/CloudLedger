@@ -29,3 +29,6 @@ The foundation contains no cloud provider credentials, provider integrations, co
 - **AuditEvent:** append-only application event history.
 
 All domain reads and writes include the authenticated organization ID. Cloud account references used by imports, budgets, anomalies and recommendations are checked within the same tenant.
+
+## Savings realization
+SavingsRealization records link to accepted optimization recommendations and preserve period, baseline, target and reported savings in integer minor units. Evidence is referenced by secure identifier only. Submitted records require an owner/admin/FinOps manager decision; verified/rejected decisions are recorded with reviewer and timestamp. CloudLedger does not connect to provider billing systems or independently validate the evidence reference.

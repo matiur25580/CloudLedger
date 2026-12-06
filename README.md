@@ -31,3 +31,11 @@ CloudLedger helps finance and engineering teams understand cloud spend by accoun
 - Forecasts use a documented observed-daily-average baseline, not an ML prediction.
 - Recommendations are workflow records; CloudLedger does not execute infrastructure changes.
 - Frontend tokens are stored in sessionStorage; production should use Secure, HttpOnly, SameSite refresh cookies with CSRF protection.
+
+## Milestone 3 — savings realization and verification
+
+- Submit actual savings outcomes against accepted optimization recommendations, with baseline, target, realized amount, period and verification method.
+- Store secure evidence references only; no evidence files are uploaded or copied.
+- Support reviewer verification/rejection with decision notes and audit events.
+- Report target, reported and verified savings totals and verified attainment.
+- Verification is an internal review workflow based on supplied evidence references, not independent cloud billing validation.
