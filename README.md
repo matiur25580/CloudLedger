@@ -21,7 +21,7 @@ CloudLedger helps finance and engineering teams understand cloud spend by accoun
 
 ## Milestones
 - **Milestone 1:** MERN TypeScript foundation, API security baseline, tests, Docker and CI.
-- **Milestone 2:** tenant-scoped cloud accounts, bounded aggregate cost imports, allocation rules, budgets, anomaly cases, deterministic forecasts, optimization recommendations and audit history.\n- **Milestone 3:** optimization-linked savings submissions, baseline-versus-observed calculations, separate-member review, verified savings summaries by currency and auditable decisions.
+- **Milestone 2:** tenant-scoped cloud accounts, bounded aggregate cost imports, allocation rules, budgets, anomaly cases, deterministic forecasts, optimization recommendations and audit history.\n- **Milestone 3:** optimization-linked savings submissions, baseline-versus-observed calculations, separate-member review, verified savings summaries by currency and auditable decisions.\n- **Milestone 4:** cloud commitment inventory and coverage/utilization reporting, expiry-aware lifecycle controls, and currency-separated business unit economics.
 
 ## Data and security boundaries
 - Tenant IDs come only from authenticated membership; client-provided organization IDs are not trusted.
