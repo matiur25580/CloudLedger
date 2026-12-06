@@ -29,3 +29,7 @@ The foundation contains no cloud provider credentials, provider integrations, co
 - **AuditEvent:** append-only application event history.
 
 All domain reads and writes include the authenticated organization ID. Cloud account references used by imports, budgets, anomalies and recommendations are checked within the same tenant.
+
+## Savings realization
+SavingsRealization records link to accepted optimization recommendations and preserve period, baseline, target and reported savings in integer minor units. Evidence is referenced by secure identifier only. Submitted records require an owner/admin/FinOps manager decision; verified/rejected decisions are recorded with reviewer and timestamp. CloudLedger does not connect to provider billing systems or independently validate the evidence reference.
+\n\n## Milestone 3 — Savings realization\n- Savings submissions are linked to an optimization record in the same organization and must use its currency.\n- Realized savings are calculated as max(0, baseline spend − observed spend), in integer minor units. Currency totals are never combined.\n- Submissions are excluded from verified totals until a different active workspace member reviews them. Review decisions and submission events are audited.\n- Evidence is represented only by a bounded reference string; no file upload or external evidence provider is implied.\n

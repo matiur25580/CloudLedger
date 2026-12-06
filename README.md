@@ -21,7 +21,7 @@ CloudLedger helps finance and engineering teams understand cloud spend by accoun
 
 ## Milestones
 - **Milestone 1:** MERN TypeScript foundation, API security baseline, tests, Docker and CI.
-- **Milestone 2:** tenant-scoped cloud accounts, bounded aggregate cost imports, allocation rules, budgets, anomaly cases, deterministic forecasts, optimization recommendations and audit history.
+- **Milestone 2:** tenant-scoped cloud accounts, bounded aggregate cost imports, allocation rules, budgets, anomaly cases, deterministic forecasts, optimization recommendations and audit history.\n- **Milestone 3:** optimization-linked savings submissions, baseline-versus-observed calculations, separate-member review, verified savings summaries by currency and auditable decisions.
 
 ## Data and security boundaries
 - Tenant IDs come only from authenticated membership; client-provided organization IDs are not trusted.
@@ -31,3 +31,11 @@ CloudLedger helps finance and engineering teams understand cloud spend by accoun
 - Forecasts use a documented observed-daily-average baseline, not an ML prediction.
 - Recommendations are workflow records; CloudLedger does not execute infrastructure changes.
 - Frontend tokens are stored in sessionStorage; production should use Secure, HttpOnly, SameSite refresh cookies with CSRF protection.
+
+## Milestone 3 — savings realization and verification
+
+- Submit actual savings outcomes against accepted optimization recommendations, with baseline, target, realized amount, period and verification method.
+- Store secure evidence references only; no evidence files are uploaded or copied.
+- Support reviewer verification/rejection with decision notes and audit events.
+- Report target, reported and verified savings totals and verified attainment.
+- Verification is an internal review workflow based on supplied evidence references, not independent cloud billing validation.
