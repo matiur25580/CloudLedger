@@ -16,3 +16,16 @@
 
 ## Product boundaries
 The foundation contains no cloud provider credentials, provider integrations, cost ingestion, budget enforcement, forecasting or infrastructure mutation. Milestone 2 introduces tenant-scoped FinOps records and controlled aggregate cost data.
+
+
+## Milestone 2 FinOps domain
+- **CloudAccount:** tenant-owned provider/account reference and accountable team. No provider credentials are stored.
+- **CostImport / CostLine:** bounded cost line imports with date, service, region, integer minor-unit amount, currency, tags and allocation fields.
+- **AllocationRule:** priority-ordered tag-to-team/cost-center rules applied to unallocated cost lines.
+- **Budget:** organization/team/account scoped amount and period with warning/critical utilization thresholds.
+- **Anomaly:** explainable variance percent, severity band, reason and investigation lifecycle.
+- **Forecast:** deterministic daily-average projection with explicit model version and assumptions.
+- **Optimization:** estimated savings, owner team and proposal-to-completion workflow.
+- **AuditEvent:** append-only application event history.
+
+All domain reads and writes include the authenticated organization ID. Cloud account references used by imports, budgets, anomalies and recommendations are checked within the same tenant.
