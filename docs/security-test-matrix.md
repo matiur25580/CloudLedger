@@ -11,6 +11,7 @@ This document separates automated checks currently present from deeper security 
 | Token parsing | Malformed bearer token regression | Invalid token cannot pass authentication |
 | Error contract | Unknown route test | Stable 404 envelope |
 | Domain calculations | Dedicated FinOps, savings policy and commitment logic tests | Deterministic calculation and lifecycle helper behavior |
+| Tenant/session integration | MongoDB-backed two-tenant suite covers commitment and unit-economics isolation, foreign account references, finance-viewer write denial, suspended membership, concurrent refresh rotation, replay and logout revocation | Broader coverage for all cost, budget, anomaly, forecast, optimization and savings routes |
 | CI quality gates | Typecheck, tests, production dependency audit and build | Static, test, dependency and compilation checks pass for the reviewed commit |
 
 ## Protected route smoke-test coverage
@@ -52,5 +53,7 @@ These checks intentionally stop at the auth middleware. They do not create datab
 - Add SSO/MFA and secure-cookie/CSRF tests when those capabilities are implemented.
 
 ## Interpretation
+
+The MongoDB integration suite also exercises real authenticated tenant and session behavior for commitments and unit economics; other product areas still need the P0 coverage listed above.
 
 The current suite is a baseline, not a security certification. Do not claim penetration testing, complete tenant-isolation verification, SOC 2 compliance, provider-integrated billing accuracy or production hardening based only on these checks. Close P0 items with authenticated, database-backed integration tests before making such claims.
